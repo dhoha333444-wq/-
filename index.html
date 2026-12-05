@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f46">
+  <title>التصميم التعليمي — درس تفاعلي</title>
+  <link rel="stylesheet" href="src/player.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-mark" aria-hidden="true">ت</div>
+    <div class="brand-copy">
+      <p class="eyebrow">مقرر تكنولوجيا التعليم · الوحدة الثالثة</p>
+      <h1>التصميم التعليمي</h1>
+    </div>
+    <span class="audience-chip">درس تفاعلي</span>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro-row" aria-label="معلومات الدرس">
+      <div>
+        <p class="kicker">الدرس الأول</p>
+        <h2>من الفكرة إلى منظومة تعلم مخططة</h2>
+        <p class="intro-copy">شاهدي الشرح، وأجيبي عن أسئلة التوقف الثلاثة داخل الفيديو، ثم أكملي الاختبار الختامي.</p>
+      </div>
+      <div class="lesson-meta">
+        <span class="meta-dot"></span>
+        <span>١٠ مشاهد متحركة</span>
+        <span class="meta-divider">·</span>
+        <span>٣ محطات تفاعلية</span>
+      </div>
+    </section>
+
+    <section class="player-card" aria-label="مشغل الفيديو التفاعلي">
+      <div class="player-topline">
+        <span id="sceneLabel">المشهد ١ من ١٠</span>
+        <span id="stopLabel">يتوقف الفيديو عند الأسئلة</span>
+      </div>
+      <div class="video-shell" id="videoShell">
+        <video id="lessonVideo" playsinline preload="metadata" poster="storyboard_frames/scene01.png" aria-label="فيديو تعليمي متحرك عن التصميم التعليمي"></video>
+        <div class="screen-shade" id="screenShade" hidden></div>
+        <div id="lessonOverlay" class="lesson-overlay" hidden role="dialog" aria-modal="true" aria-live="polite"></div>
+        <div id="videoError" class="video-error" hidden></div>
+      </div>
+      <div class="controls-row">
+        <button id="playButton" class="control-button primary" type="button" aria-label="تشغيل الفيديو">تشغيل</button>
+        <div class="progress-area">
+          <div class="progress-track" aria-label="تقدم الفيديو" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span id="progressFill"></span>
+          </div>
+          <div class="time-row"><span id="currentTime">٠:٠٠</span><span id="duration">--:--</span></div>
+        </div>
+        <button id="muteButton" class="control-button" type="button" aria-label="كتم الصوت">الصوت</button>
+        <button id="fullscreenButton" class="control-button" type="button">ملء الشاشة</button>
+      </div>
+      <div class="player-note"><span class="note-icon">i</span><span>لا يمكن تجاوز محطات الأسئلة؛ أجيبي أولًا ثم اختاري المتابعة أو إعادة المقطع.</span></div>
+    </section>
+
+    <section class="learning-strip" aria-label="موضوعات الدرس">
+      <div class="strip-heading"><span class="strip-icon">مسار الدرس</span><span>تتبعي الأفكار بهذا الترتيب</span></div>
+      <ol class="scene-list">
+        <li><span>١–٣</span> المفهوم والأهمية</li>
+        <li><span>٤</span> الخطوات التسع</li>
+        <li><span>٥–٦</span> النماذج وADDIE</li>
+        <li><span>٧–٩</span> مكونات المراحل والتقويم</li>
+        <li><span>١٠</span> الخلاصة</li>
+      </ol>
+    </section>
+
+    <footer class="page-footer"><span>المصدر العلمي: مقرر تكنولوجيا التعليم، الصفحات المطبوعة ٣٨–٤٤.</span><span>واجهة عربية · اتجاه من اليمين إلى اليسار</span></footer>
+  </main>
+  <script src="src/player.js" defer></script>
+</body>
+</html>

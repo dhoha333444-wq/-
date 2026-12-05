@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, initial-scale=1">
+<title>عينة متحركة — التصميم التعليمي</title>
+<style>
+@font-face{font-family:NotoArabic;src:url('../assets/fonts/NotoSansArabic-Regular.ttf') format('truetype');font-weight:400}
+@font-face{font-family:NotoArabic;src:url('../assets/fonts/NotoSansArabic-Bold.ttf') format('truetype');font-weight:700}
+*{box-sizing:border-box} html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#f5f3ec}
+svg{display:block;width:1280px;height:720px;font-family:NotoArabic,'Noto Sans Arabic',Tahoma,sans-serif}
+text{fill:#173b40} .shadow{filter:url(#softShadow)}
+</style>
+</head>
+<body>
+<svg id="scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="عينة رسوم متحركة تعليمية عن التصميم التعليمي">
+<defs>
+ <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#77b6aa" stroke-width="1.5"/></marker>
+ <linearGradient id="boardFill" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fafffc"/><stop offset="1" stop-color="#e3f1ec"/></linearGradient>
+ <linearGradient id="floorFill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e9e7df"/><stop offset="1" stop-color="#d8d8cf"/></linearGradient>
+</defs>
+<!-- الجامعة -->
+<rect width="1280" height="720" fill="#f5f3ec"/>
+<path d="M0 505 Q300 488 640 507 T1280 499 L1280 720 L0 720Z" fill="url(#floorFill)"/>
+<path d="M0 506 Q310 485 640 507 T1280 499" fill="none" stroke="#b9d3cc" stroke-width="4"/>
+<g opacity=".9">
+ <rect x="58" y="75" width="136" height="166" rx="18" fill="#e7f3f1" stroke="#b1d6cf" stroke-width="6"/>
+ <path d="M126 78V238M62 157H190" stroke="#fff" stroke-width="8"/>
+ <circle cx="162" cy="113" r="15" fill="#e6bc67"/>
+ <path d="M76 220Q108 159 131 211Q157 155 181 219Z" fill="#c3ded5"/>
+</g>
+<text x="210" y="52" font-size="20" fill="#648b84">قاعة جامعية</text>
+<!-- لوحة العرض -->
+<g class="shadow">
+ <rect x="215" y="104" width="850" height="438" rx="34" fill="#153f46"/>
+ <rect x="232" y="121" width="816" height="404" rx="24" fill="url(#boardFill)"/>
+</g>
+<circle cx="300" cy="164" r="62" fill="#d6ebe4" opacity=".6"/>
+<circle cx="1000" cy="492" r="88" fill="#f1e7ca" opacity=".52"/>
+<text id="boardTitle" x="640" y="210" text-anchor="middle" font-size="32" font-weight="700">درس بلا مسار واضح</text>
+<text id="boardSub" x="640" y="250" text-anchor="middle" font-size="19" fill="#527b75">تتبع العناصر المتناثرة</text>
+<!-- سؤال الطالب -->
+<g id="questionBubble" opacity="0" transform="translate(80 -35)">
+ <rect x="190" y="286" width="250" height="62" rx="22" fill="#fff" stroke="#b4d6ce" stroke-width="2"/>
+ <path d="M203 338L185 356L190 329" fill="#fff" stroke="#b4d6ce" stroke-width="2"/>
+ <text x="315" y="326" text-anchor="middle" font-size="22" font-weight="700">ماذا سنتعلم؟</text>
+</g>
+<!-- الأسهم بين البطاقات -->
+<g id="arrows" opacity="0" fill="none" stroke="#77b6aa" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)">
+ <path d="M842 365 C800 365 770 365 742 365"/>
+ <path d="M642 365 C600 365 570 365 542 365"/>
+ <path d="M442 365 C400 365 370 365 342 365"/>
+</g>
+<!-- البطاقات المتحركة -->
+<g id="cards">
+ <g id="card-goal" class="card"><rect width="165" height="86" rx="20" fill="#fff" stroke="#e2bd68" stroke-width="4"/><circle cx="32" cy="43" r="17" fill="#e7bd68"/><circle cx="32" cy="43" r="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="32" cy="43" r="3.5" fill="#fff"/><text x="103" y="51" text-anchor="middle" font-size="22" font-weight="700">هدف</text></g>
+ <g id="card-content" class="card"><rect width="165" height="86" rx="20" fill="#fff" stroke="#64a99b" stroke-width="4"/><circle cx="32" cy="43" r="17" fill="#64a99b"/><path d="M24 34Q32 31 32 37V52Q32 47 24 48ZM40 34Q32 31 32 37V52Q32 47 40 48Z" fill="none" stroke="#fff" stroke-width="2.5"/><text x="105" y="51" text-anchor="middle" font-size="22" font-weight="700">محتوى</text></g>
+ <g id="card-activity" class="card"><rect width="165" height="86" rx="20" fill="#fff" stroke="#d7896f" stroke-width="4"/><circle cx="32" cy="43" r="17" fill="#d7896f"/><path d="M32 31Q24 32 25 41Q26 46 30 48V53H35V48Q40 45 40 40Q40 32 32 31ZM29 57H36" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><text x="105" y="51" text-anchor="middle" font-size="22" font-weight="700">نشاط</text></g>
+ <g id="card-assess" class="card"><rect width="165" height="86" rx="20" fill="#fff" stroke="#9a83bf" stroke-width="4"/><circle cx="32" cy="43" r="17" fill="#9a83bf"/><path d="M24 43L30 49L41 36" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="105" y="51" text-anchor="middle" font-size="21" font-weight="700">تقويم</text></g>
+</g>
+<text id="routeLabel" x="640" y="461" text-anchor="middle" font-size="20" fill="#4d7771" opacity="0">مسار مترابط للتعلّم</text>
+<g id="heroTitle" opacity="0">
+ <rect x="410" y="168" width="460" height="66" rx="24" fill="#fff" stroke="#b9ded4" stroke-width="2"/>
+ <text x="640" y="213" text-anchor="middle" font-size="32" font-weight="700">التصميم التعليمي</text>
+</g>
+<!-- الطالب -->
+<g id="student" transform="translate(132 0)">
+ <ellipse cx="0" cy="500" rx="78" ry="15" fill="#bec9c3" opacity=".5"/>
+ <path d="M-29 464L-34 520Q-35 530 -23 530H-7L0 475ZM6 475L7 521Q7 531 20 531H35Q45 528 40 519L28 461Z" fill="#245363"/>
+ <path d="M-39 527H-4Q3 531 1 540H-43Q-52 537 -47 531ZM9 528H38Q49 530 50 539H8Q0 536 4 532Z" fill="#173f48"/>
+ <path d="M-54 364Q-60 347 -48 339H42Q56 350 50 377L37 466Q0 481 -39 466Z" fill="#d8896d"/>
+ <path d="M-42 378Q-76 392 -79 430" fill="none" stroke="#efc49f" stroke-width="18" stroke-linecap="round"/>
+ <g id="studentArm" transform="rotate(0 38 378)"><path d="M39 376Q72 394 63 424" fill="none" stroke="#efc49f" stroke-width="18" stroke-linecap="round"/></g>
+ <rect x="-12" y="335" width="24" height="38" rx="11" fill="#efc49f"/>
+ <ellipse cx="0" cy="297" rx="45" ry="53" fill="#f2c9a6"/>
+ <path d="M-45 295Q-46 244 -3 241Q38 239 46 278L39 289Q21 281 4 268Q-17 289 -44 300Z" fill="#253840"/>
+ <ellipse cx="-15" cy="300" rx="3.5" ry="5" fill="#173b40"/><ellipse cx="16" cy="300" rx="3.5" ry="5" fill="#173b40"/>
+ <path id="studentBrowL" d="M-23 286L-10 289" stroke="#72504b" stroke-width="3" stroke-linecap="round"/>
+ <path id="studentBrowR" d="M10 289L23 286" stroke="#72504b" stroke-width="3" stroke-linecap="round"/>
+ <path id="studentMouth" d="M-9 320Q0 320 9 320" fill="none" stroke="#9d5f5c" stroke-width="3" stroke-linecap="round"/>
+ <circle cx="-29" cy="313" r="5" fill="#eaa293" opacity=".55"/><circle cx="29" cy="313" r="5" fill="#eaa293" opacity=".55"/>
+ <text x="0" y="572" text-anchor="middle" font-size="19" fill="#4d7771">الطالب</text>
+</g>
+<!-- المعلم -->
+<g id="teacher" transform="translate(1108 0)">
+ <ellipse cx="0" cy="500" rx="80" ry="15" fill="#bec9c3" opacity=".5"/>
+ <path d="M-28 461L-34 521Q-35 531 -22 531H-5L0 472ZM7 473L9 520Q10 531 24 531H40Q49 528 45 519L30 460Z" fill="#285361"/>
+ <path d="M-43 527H-4Q3 532 0 540H-45Q-53 538 -48 532ZM12 528H42Q52 532 51 540H10Q3 537 7 532Z" fill="#173f48"/>
+ <path d="M-52 360Q-62 345 -46 338H44Q58 350 52 380L39 464Q0 479 -39 464Z" fill="#287c75"/>
+ <path d="M-15 342L0 365L15 342" fill="#fff" opacity=".85"/>
+ <g id="teacherArm" transform="rotate(0 -43 365)"><path d="M-46 363Q-79 380 -93 409" fill="none" stroke="#efc49f" stroke-width="18" stroke-linecap="round"/><circle cx="-96" cy="415" r="10" fill="#efc49f"/></g>
+ <path d="M43 360Q72 372 77 404" fill="none" stroke="#efc49f" stroke-width="18" stroke-linecap="round"/>
+ <rect x="-12" y="331" width="24" height="34" rx="11" fill="#efc49f"/>
+ <ellipse cx="0" cy="292" rx="45" ry="53" fill="#f2c9a6"/>
+ <path d="M-45 291Q-51 239 -2 236Q39 237 47 272L40 285Q18 278 7 264Q-17 285 -44 294Z" fill="#2d2730"/>
+ <ellipse cx="-15" cy="295" rx="3.5" ry="5" fill="#173b40"/><ellipse cx="16" cy="295" rx="3.5" ry="5" fill="#173b40"/>
+ <path d="M-10 316Q0 326 11 316" fill="none" stroke="#9d5f5c" stroke-width="3.5" stroke-linecap="round"/>
+ <circle cx="0" cy="398" r="13" fill="#e4bf66"/><path d="M-5 398L-1 402L6 393" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+ <text x="0" y="572" text-anchor="middle" font-size="19" fill="#4d7771">المعلم</text>
+</g>
+<text x="640" y="674" text-anchor="middle" font-size="17" fill="#698c85">عينة متحركة — مدخل إلى التصميم التعليمي</text>
+</svg>
+<script>
+const cards=[
+ {id:'card-goal',start:[590,285,-10],end:[850,324,0]},
+ {id:'card-content',start:[680,408,12],end:[650,324,0]},
+ {id:'card-activity',start:[370,400,-13],end:[450,324,0]},
+ {id:'card-assess',start:[775,268,9],end:[250,324,0]}
+];
+const clamp=x=>Math.max(0,Math.min(1,x));
+const ease=x=>{x=clamp(x);return x*x*(3-2*x)};
+function renderAt(t){
+ const p=ease((t-7.0)/7.5);
+ for(let i=0;i<cards.length;i++){
+  const c=cards[i], el=document.getElementById(c.id); let x,y,r;
+  if(t<7){const wob=Math.sin(t*2.1+i*1.8)*3; x=c.start[0]+wob; y=c.start[1]+Math.cos(t*1.7+i)*4; r=c.start[2]+Math.sin(t*1.2+i)*1.3;}
+  else {x=c.start[0]+(c.end[0]-c.start[0])*p;y=c.start[1]+(c.end[1]-c.start[1])*p;r=c.start[2]*(1-p);}
+  const bob=t>14?Math.sin((t-14)*2+i*.7)*1.3:0;
+  el.setAttribute('transform',`translate(${x} ${y+bob}) rotate(${r} 82.5 43)`);
+ }
+ const ordered=clamp((t-9)/2.2);
+ document.getElementById('arrows').setAttribute('opacity',ordered*.9);
+ document.getElementById('questionBubble').setAttribute('opacity',clamp((t-3.2)/.6)*(1-clamp((t-7.4)/.5)));
+ document.getElementById('boardTitle').setAttribute('opacity',t<7?1:1-clamp((t-7)/.6));
+ document.getElementById('boardSub').setAttribute('opacity',t<7?1:1-clamp((t-7)/.6));
+ document.getElementById('routeLabel').setAttribute('opacity',clamp((t-13.5)/1));
+ document.getElementById('heroTitle').setAttribute('opacity',clamp((t-15.8)/.9));
+ const armRaise=ease((t-15.2)/1.2);
+ document.getElementById('studentArm').setAttribute('transform',`rotate(${-112*armRaise} 38 378)`);
+ const point=ease((t-8.5)/1.4)*(1-ease((t-16.8)/.8));
+ document.getElementById('teacherArm').setAttribute('transform',`rotate(${-48*point} -43 365)`);
+ const smile=ease((t-11.8)/1.3);
+ document.getElementById('studentMouth').setAttribute('d',`M-9 320Q0 ${320+11*smile} 9 320`);
+ document.getElementById('studentBrowL').setAttribute('d',`M-23 ${286+4*smile}L-10 ${289+2*smile}`);
+ document.getElementById('studentBrowR').setAttribute('d',`M10 ${289+2*smile}L23 ${286+4*smile}`);
+ const student=document.getElementById('student'); student.setAttribute('transform',`translate(132 ${Math.sin(t*1.4)*1.7})`);
+ const teacher=document.getElementById('teacher'); teacher.setAttribute('transform',`translate(1108 ${Math.sin(t*1.7)*1.4})`);
+}
+window.renderAt=renderAt; renderAt(0);
+</script>
+</body>
+</html>
